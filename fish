@@ -1,0 +1,1 @@
+/home/hemanth/.local/share/caelestia/fish
